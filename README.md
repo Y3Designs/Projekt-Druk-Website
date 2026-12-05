@@ -2,23 +2,12 @@
 
 Modernizacja strony projekt-druk.pl. Ciemny motyw (bez przełącznika), zachowane logo, submarki i treści. Nowy, prosty landing page z "noisy gradient" w hero.
 
-## Podgląd
-
-```bash
-cd projekt-druk-2027
-python3 -m http.server 8002
-```
-
-Otwórz `http://localhost:8002` (albo po prostu `index.html`).
-
 ## Pliki
 
 - `index.html` — strona
 - `styles.css` — ciemny motyw, gradient z szumem, layout, responsywność
 - `main.js` — sticky header, animacje wejścia, przycisk "do góry", rok w stopce
 - `img/` — oryginalne zdjęcia i favicon z obecnej strony
-
-Oryginał (HTML/CSS/JS + zdjęcia) leży obok w `../projekt-druk-original/`.
 
 ## Co zachowane
 
@@ -38,6 +27,3 @@ Oryginał (HTML/CSS/JS + zdjęcia) leży obok w `../projekt-druk-original/`.
 - `prefers-reduced-motion` i semantyczny HTML
 - Drobna korekta literówki: „wydruku” → „wydruki” w sekcji Technologia
 
-## Deploy
-
-Statyczna strona — wgraj folder na hosting (GitHub Pages, Netlify albo hosting Projekt-Druk).
